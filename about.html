@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -76,11 +76,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-4fb7e8e12f7e35463ebc24fc85fbb753.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
@@ -120,7 +119,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -397,31 +396,28 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-
-<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-about-solana column-body">
+  <div class="about-entity">
+    <div class="entity-contents">
+      <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">About</h1>
 </div>
-
-
-
 <div class="quarto-title-meta">
-
-    
-  
-    
   </div>
-  
-
-
-</header>
-
+</header> <div class="about-links">
+  <a href="https://github.com/suncodeearth" class="about-link" rel="" target="">
+    <i class="bi bi-github"></i>
+     <span class="about-link-text">Github</span>
+  </a>
+  <a href="https://observablehq.com/@suncodeearth" class="about-link" rel="" target="">
+    <i class="bi bi-0-circle-fill"></i>
+     <span class="about-link-text">Observable</span>
+  </a>
+</div>
+      <div class="about-contents"><main class="content" id="quarto-document-content">
 
 <p>The website is created using <a href="https://quarto.org/docs/websites/">Quarto Website</a> and related approaches, solely by Shipeng Sun.</p>
 <p>The list of publications is automatically generated using <a href="https://quarto.org/docs/authoring/citations.html#including-uncited-items">Quarto Citation for Uncited Items</a>.</p>
@@ -430,74 +426,72 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>The simple accordion is created by applying a modified version of <a href="https://michu2k.github.io/Accordion/">Accordion JS</a>.</p>
 <p>Suggestions and comments are welcome and appreciated.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="21" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 20;"><span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">getDualCulturalDates</span>() {</span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> now <span class="op">=</span> <span class="kw">new</span> <span class="bu">Date</span>()<span class="op">;</span></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    <span class="co">// 1. Western Format (ISO 8601 or Localized)</span></span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> westernDate <span class="op">=</span> now<span class="op">.</span><span class="fu">toLocaleDateString</span>(<span class="st">'en-US'</span><span class="op">,</span> {</span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>        <span class="dt">month</span><span class="op">:</span> <span class="st">'long'</span><span class="op">,</span></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>        <span class="dt">day</span><span class="op">:</span> <span class="st">'numeric'</span><span class="op">,</span></span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>        <span class="dt">year</span><span class="op">:</span> <span class="st">'numeric'</span><span class="op">,</span></span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>    })<span class="op">;</span></span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>    <span class="co">// 2. Ancient Chinese Format (Lunar/Sexagenary)</span></span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>    <span class="co">// We use the 'zh-u-ca-chinese' locale to trigger the Chinese Calendar</span></span>
-<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> chineseDate <span class="op">=</span> <span class="kw">new</span> <span class="bu">Intl</span><span class="op">.</span><span class="fu">DateTimeFormat</span>(<span class="st">'zh-Hans-CN-u-ca-chinese'</span><span class="op">,</span> {</span>
-<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>        <span class="dt">dateStyle</span><span class="op">:</span> <span class="st">'full'</span><span class="op">,</span></span>
-<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>        <span class="co">//weekday: 'long',</span></span>
-<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>        <span class="co">//year: 'numeric',</span></span>
-<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>        <span class="co">//month: 'long',</span></span>
-<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>        <span class="co">//day: '2-digit',</span></span>
-<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>    })<span class="op">.</span><span class="fu">format</span>(now)<span class="op">;</span></span>
-<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="st">"(Gregorian) "</span> <span class="op">+</span> westernDate <span class="op">+</span> <span class="st">" &lt;&lt;&lt;&lt;V&gt;&gt;&gt;&gt;（农历）"</span> <span class="op">+</span> chineseDate</span>
-<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> {</span>
-<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>        <span class="dt">western</span><span class="op">:</span> westernDate<span class="op">,</span></span>
-<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>        <span class="dt">chinese</span><span class="op">:</span> chineseDate</span>
-<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>    }<span class="op">;</span></span>
-<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="34" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 33;"><span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">getDualCulturalDates</span>() {</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> now <span class="op">=</span> <span class="kw">new</span> <span class="bu">Date</span>()<span class="op">;</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>    <span class="co">// 1. Western Format (ISO 8601 or Localized)</span></span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> westernDate <span class="op">=</span> now<span class="op">.</span><span class="fu">toLocaleDateString</span>(<span class="st">'en-US'</span><span class="op">,</span> {</span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>        <span class="dt">month</span><span class="op">:</span> <span class="st">'long'</span><span class="op">,</span></span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>        <span class="dt">day</span><span class="op">:</span> <span class="st">'numeric'</span><span class="op">,</span></span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>        <span class="dt">year</span><span class="op">:</span> <span class="st">'numeric'</span><span class="op">,</span></span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>    })<span class="op">;</span></span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>    <span class="co">// 2. Ancient Chinese Format (Lunar/Sexagenary)</span></span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>    <span class="co">// We use the 'zh-u-ca-chinese' locale to trigger the Chinese Calendar</span></span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> chineseDate <span class="op">=</span> <span class="kw">new</span> <span class="bu">Intl</span><span class="op">.</span><span class="fu">DateTimeFormat</span>(<span class="st">'zh-Hans-CN-u-ca-chinese'</span><span class="op">,</span> {</span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>        <span class="dt">dateStyle</span><span class="op">:</span> <span class="st">'full'</span><span class="op">,</span></span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a>        <span class="co">//weekday: 'long',</span></span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>        <span class="co">//year: 'numeric',</span></span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>        <span class="co">//month: 'long',</span></span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>        <span class="co">//day: '2-digit',</span></span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>    })<span class="op">.</span><span class="fu">format</span>(now)<span class="op">;</span></span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="st">"(Gregorian) "</span> <span class="op">+</span> westernDate <span class="op">+</span> <span class="st">" &lt;&lt;&lt;&lt;V&gt;&gt;&gt;&gt;（农历）"</span> <span class="op">+</span> chineseDate</span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> {</span>
+<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a>        <span class="dt">western</span><span class="op">:</span> westernDate<span class="op">,</span></span>
+<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a>        <span class="dt">chinese</span><span class="op">:</span> chineseDate</span>
+<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a>    }<span class="op">;</span></span>
+<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div id="ojs-cell-1" data-nodetype="declaration">
-
 </div>
 </div>
 </div>
 <section id="shipeng-sun.-all-rights-reserved." class="level5">
-<h5 class="anchored" data-anchor-id="shipeng-sun.-all-rights-reserved.">© Shipeng Sun. All Rights Reserved.</h5>
-<p><span>~<span id="ojs-element-id-1"></span>~</span></p>
+<h5 data-anchor-id="shipeng-sun.-all-rights-reserved.">© Shipeng Sun. All Rights Reserved.</h5>
+<p><sub><span><span id="ojs-element-id-1"></span></span></sub></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="56" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 55;"><span id="cb2-56"><a href="#cb2-56" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> <span class="dv">10</span></span>
-<span id="cb2-57"><a href="#cb2-57" aria-hidden="true" tabindex="-1"></a><span class="co">/*</span></span>
-<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a><span class="co">父系：</span></span>
-<span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a><span class="co">    爷爷：孙玉生，奶奶：黄氏，黄佩桂（贵）</span></span>
-<span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a><span class="co">    父亲：孙朝义，母亲：谢秀珍</span></span>
-<span id="cb2-61"><a href="#cb2-61" aria-hidden="true" tabindex="-1"></a><span class="co">    叔伯：孙朝礼，孙朝庆</span></span>
-<span id="cb2-62"><a href="#cb2-62" aria-hidden="true" tabindex="-1"></a><span class="co">    姑姑：孙秀芝，孙秀华</span></span>
-<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a><span class="co">母系：</span></span>
-<span id="cb2-64"><a href="#cb2-64" aria-hidden="true" tabindex="-1"></a><span class="co">    姥爷：谢树升，姥娘：刘氏 （康家，原配因为贩卖大烟被查封，受气离婚）</span></span>
-<span id="cb2-65"><a href="#cb2-65" aria-hidden="true" tabindex="-1"></a><span class="co">    舅舅：谢玉贵  姨：谢秀莲</span></span>
-<span id="cb2-66"><a href="#cb2-66" aria-hidden="true" tabindex="-1"></a><span class="co">        姨夫：吴玉旗（奇？），表弟 吴学东，吴学青</span></span>
-<span id="cb2-67"><a href="#cb2-67" aria-hidden="true" tabindex="-1"></a><span class="co">    二姥爷：</span></span>
-<span id="cb2-68"><a href="#cb2-68" aria-hidden="true" tabindex="-1"></a><span class="co">        谢玉安 谢玉顺 谢玉平 谢玉海 谢玉阳 谢玉斌 谢秀文 谢秀英</span></span>
-<span id="cb2-69"><a href="#cb2-69" aria-hidden="true" tabindex="-1"></a><span class="co">        </span></span>
-<span id="cb2-70"><a href="#cb2-70" aria-hidden="true" tabindex="-1"></a><span class="co">姊妹：孙世梅（爱勤，春香），孙世杰（爱洁），孙世丽（海英），原名孙世英</span></span>
-<span id="cb2-71"><a href="#cb2-71" aria-hidden="true" tabindex="-1"></a><span class="co">姐夫：温信文，孙健，宋建志</span></span>
-<span id="cb2-72"><a href="#cb2-72" aria-hidden="true" tabindex="-1"></a><span class="co">外甥：温淑敏（夫，张金良），孙明明，宋清源（源源）（妻，张）</span></span>
-<span id="cb2-73"><a href="#cb2-73" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-74"><a href="#cb2-74" aria-hidden="true" tabindex="-1"></a><span class="co">自家：邓𫖮，孙西悦（西来之悦，西方游学，得之众悦），孙楷钧（正直而稳重）</span></span>
-<span id="cb2-75"><a href="#cb2-75" aria-hidden="true" tabindex="-1"></a><span class="co">    𫖮 很难输入。</span></span>
-<span id="cb2-76"><a href="#cb2-76" aria-hidden="true" tabindex="-1"></a><span class="co">    〔𫖮〕字仓颉码是UUMBO，郑码是FVKE。</span></span>
-<span id="cb2-77"><a href="#cb2-77" aria-hidden="true" tabindex="-1"></a><span class="co">    〔𫖮〕字的UNICODE是U+2B5AE，位于UNICODE的中日韩统一表意文字扩展区C，</span></span>
-<span id="cb2-78"><a href="#cb2-78" aria-hidden="true" tabindex="-1"></a><span class="co">                10进制： 177582，UTF-32：0002B5AE，UTF-8：F0 AB 96 AE。</span></span>
-<span id="cb2-79"><a href="#cb2-79" aria-hidden="true" tabindex="-1"></a><span class="co">    〔𫖮〕字在《通用规范汉字表》的三级字表中，序号7367。</span></span>
-<span id="cb2-80"><a href="#cb2-80" aria-hidden="true" tabindex="-1"></a><span class="co">    https://www.hanyuguoxue.com/zidian/zi-177582</span></span>
-<span id="cb2-81"><a href="#cb2-81" aria-hidden="true" tabindex="-1"></a><span class="co">    </span></span>
-<span id="cb2-82"><a href="#cb2-82" aria-hidden="true" tabindex="-1"></a><span class="co">岳系：</span></span>
-<span id="cb2-83"><a href="#cb2-83" aria-hidden="true" tabindex="-1"></a><span class="co">    岳父：邓球柏，岳母：夏馥莲</span></span>
-<span id="cb2-84"><a href="#cb2-84" aria-hidden="true" tabindex="-1"></a><span class="co">*/</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="69" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 68;"><span id="cb2-69"><a href="#cb2-69" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> <span class="dv">10</span></span>
+<span id="cb2-70"><a href="#cb2-70" aria-hidden="true" tabindex="-1"></a><span class="co">/*</span></span>
+<span id="cb2-71"><a href="#cb2-71" aria-hidden="true" tabindex="-1"></a><span class="co">父系：</span></span>
+<span id="cb2-72"><a href="#cb2-72" aria-hidden="true" tabindex="-1"></a><span class="co">    爷爷：孙玉生，奶奶：黄氏，黄佩桂（贵）</span></span>
+<span id="cb2-73"><a href="#cb2-73" aria-hidden="true" tabindex="-1"></a><span class="co">    父亲：孙朝义，母亲：谢秀珍</span></span>
+<span id="cb2-74"><a href="#cb2-74" aria-hidden="true" tabindex="-1"></a><span class="co">    叔伯：孙朝礼，孙朝庆</span></span>
+<span id="cb2-75"><a href="#cb2-75" aria-hidden="true" tabindex="-1"></a><span class="co">    姑姑：孙秀芝，孙秀华</span></span>
+<span id="cb2-76"><a href="#cb2-76" aria-hidden="true" tabindex="-1"></a><span class="co">母系：</span></span>
+<span id="cb2-77"><a href="#cb2-77" aria-hidden="true" tabindex="-1"></a><span class="co">    姥爷：谢树升，姥娘：刘氏 （康家，原配因为贩卖大烟被查封，受气离婚）</span></span>
+<span id="cb2-78"><a href="#cb2-78" aria-hidden="true" tabindex="-1"></a><span class="co">    舅舅：谢玉贵  姨：谢秀莲</span></span>
+<span id="cb2-79"><a href="#cb2-79" aria-hidden="true" tabindex="-1"></a><span class="co">        姨夫：吴玉旗（奇？），表弟 吴学东，吴学青</span></span>
+<span id="cb2-80"><a href="#cb2-80" aria-hidden="true" tabindex="-1"></a><span class="co">    二姥爷：</span></span>
+<span id="cb2-81"><a href="#cb2-81" aria-hidden="true" tabindex="-1"></a><span class="co">        谢玉安 谢玉顺 谢玉平 谢玉海 谢玉阳 谢玉斌 谢秀文 谢秀英</span></span>
+<span id="cb2-82"><a href="#cb2-82" aria-hidden="true" tabindex="-1"></a><span class="co">        </span></span>
+<span id="cb2-83"><a href="#cb2-83" aria-hidden="true" tabindex="-1"></a><span class="co">姊妹：孙世梅（爱勤，春香），孙世杰（爱洁），孙世丽（海英），原名孙世英</span></span>
+<span id="cb2-84"><a href="#cb2-84" aria-hidden="true" tabindex="-1"></a><span class="co">姐夫：温信文，孙健，宋建志</span></span>
+<span id="cb2-85"><a href="#cb2-85" aria-hidden="true" tabindex="-1"></a><span class="co">外甥：温淑敏（夫，张金良），孙明明，宋清源（源源）（妻，张）</span></span>
+<span id="cb2-86"><a href="#cb2-86" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-87"><a href="#cb2-87" aria-hidden="true" tabindex="-1"></a><span class="co">自家：邓𫖮，孙西悦（西来之悦，西方游学，得之众悦），孙楷钧（正直而稳重）</span></span>
+<span id="cb2-88"><a href="#cb2-88" aria-hidden="true" tabindex="-1"></a><span class="co">    𫖮 很难输入。</span></span>
+<span id="cb2-89"><a href="#cb2-89" aria-hidden="true" tabindex="-1"></a><span class="co">    〔𫖮〕字仓颉码是UUMBO，郑码是FVKE。</span></span>
+<span id="cb2-90"><a href="#cb2-90" aria-hidden="true" tabindex="-1"></a><span class="co">    〔𫖮〕字的UNICODE是U+2B5AE，位于UNICODE的中日韩统一表意文字扩展区C，</span></span>
+<span id="cb2-91"><a href="#cb2-91" aria-hidden="true" tabindex="-1"></a><span class="co">                10进制： 177582，UTF-32：0002B5AE，UTF-8：F0 AB 96 AE。</span></span>
+<span id="cb2-92"><a href="#cb2-92" aria-hidden="true" tabindex="-1"></a><span class="co">    〔𫖮〕字在《通用规范汉字表》的三级字表中，序号7367。</span></span>
+<span id="cb2-93"><a href="#cb2-93" aria-hidden="true" tabindex="-1"></a><span class="co">    https://www.hanyuguoxue.com/zidian/zi-177582</span></span>
+<span id="cb2-94"><a href="#cb2-94" aria-hidden="true" tabindex="-1"></a><span class="co">    </span></span>
+<span id="cb2-95"><a href="#cb2-95" aria-hidden="true" tabindex="-1"></a><span class="co">岳系：</span></span>
+<span id="cb2-96"><a href="#cb2-96" aria-hidden="true" tabindex="-1"></a><span class="co">    岳父：邓球柏，岳母：夏馥莲</span></span>
+<span id="cb2-97"><a href="#cb2-97" aria-hidden="true" tabindex="-1"></a><span class="co">*/</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div id="ojs-cell-2" data-nodetype="declaration">
-
 </div>
 </div>
 </div>
@@ -509,8 +503,11 @@ eyJjb250ZW50cyI6WyAgeyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiaW5saW5lIjoidHJ1ZSIsInNv
 </script>
 </div>
 </section>
-
-</main> <!-- /main -->
+</main></div>
+    </div>
+  </div>
+</div>
+ <!-- /main -->
 <script type="ojs-module-contents">
 eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImZ1bmN0aW9uIGdldER1YWxDdWx0dXJhbERhdGVzKCkge1xyXG4gICAgY29uc3Qgbm93ID0gbmV3IERhdGUoKTtcclxuXHJcbiAgICAvLyAxLiBXZXN0ZXJuIEZvcm1hdCAoSVNPIDg2MDEgb3IgTG9jYWxpemVkKVxyXG4gICAgY29uc3Qgd2VzdGVybkRhdGUgPSBub3cudG9Mb2NhbGVEYXRlU3RyaW5nKCdlbi1VUycsIHtcclxuICAgICAgICBtb250aDogJ2xvbmcnLFxyXG4gICAgICAgIGRheTogJ251bWVyaWMnLFxyXG4gICAgICAgIHllYXI6ICdudW1lcmljJyxcclxuICAgIH0pO1xyXG5cclxuICAgIC8vIDIuIEFuY2llbnQgQ2hpbmVzZSBGb3JtYXQgKEx1bmFyL1NleGFnZW5hcnkpXHJcbiAgICAvLyBXZSB1c2UgdGhlICd6aC11LWNhLWNoaW5lc2UnIGxvY2FsZSB0byB0cmlnZ2VyIHRoZSBDaGluZXNlIENhbGVuZGFyXHJcbiAgICBjb25zdCBjaGluZXNlRGF0ZSA9IG5ldyBJbnRsLkRhdGVUaW1lRm9ybWF0KCd6aC1IYW5zLUNOLXUtY2EtY2hpbmVzZScsIHtcclxuICAgICAgICBkYXRlU3R5bGU6ICdmdWxsJyxcclxuICAgICAgICAvL3dlZWtkYXk6ICdsb25nJyxcclxuICAgICAgICAvL3llYXI6ICdudW1lcmljJyxcclxuICAgICAgICAvL21vbnRoOiAnbG9uZycsXHJcbiAgICAgICAgLy9kYXk6ICcyLWRpZ2l0JyxcclxuICAgIH0pLmZvcm1hdChub3cpO1xyXG5cclxuICAgIHJldHVybiBcIihHcmVnb3JpYW4pIFwiICsgd2VzdGVybkRhdGUgKyBcIiA8PDw8Vj4+Pj7vvIjlhpzljobvvIlcIiArIGNoaW5lc2VEYXRlXHJcbiAgICByZXR1cm4ge1xyXG4gICAgICAgIHdlc3Rlcm46IHdlc3Rlcm5EYXRlLFxyXG4gICAgICAgIGNoaW5lc2U6IGNoaW5lc2VEYXRlXHJcbiAgICB9O1xyXG59XHJcblxyXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTIiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJhID0gMTBcclxuLypcclxu54i257O777yaXHJcbiAgICDniLfniLfvvJrlrZnnjonnlJ/vvIzlpbblpbbvvJrpu4TmsI/vvIzpu4TkvanmoYLvvIjotLXvvIlcclxuICAgIOeItuS6su+8muWtmeacneS5ie+8jOavjeS6su+8muiwouengOePjVxyXG4gICAg5Y+U5Lyv77ya5a2Z5pyd56S877yM5a2Z5pyd5bqGXHJcbiAgICDlp5Hlp5HvvJrlrZnnp4Doip3vvIzlrZnnp4DljY5cclxu5q+N57O777yaXHJcbiAgICDlp6XniLfvvJrosKLmoJHljYfvvIzlp6XlqJjvvJrliJjmsI8g77yI5bq35a6277yM5Y6f6YWN5Zug5Li66LSp5Y2W5aSn54Of6KKr5p+l5bCB77yM5Y+X5rCU56a75ama77yJXHJcbiAgICDoiIXoiIXvvJrosKLnjonotLUgIOWnqO+8muiwouengOiOslxyXG4gICAgICAgIOWnqOWkq++8muWQtOeOieaXl++8iOWlh++8n++8ie+8jOihqOW8nyDlkLTlrabkuJzvvIzlkLTlrabpnZJcclxuICAgIOS6jOWnpeeIt++8mlxyXG4gICAgICAgIOiwoueOieWuiSDosKLnjonpobog6LCi546J5bmzIOiwoueOiea1tyDosKLnjonpmLMg6LCi546J5paMIOiwouengOaWhyDosKLnp4Doi7FcclxuICAgICAgICBcclxu5aeK5aa577ya5a2Z5LiW5qKF77yI54ix5Yuk77yM5pil6aaZ77yJ77yM5a2Z5LiW5p2w77yI54ix5rSB77yJ77yM5a2Z5LiW5Li977yI5rW36Iux77yJ77yM5Y6f5ZCN5a2Z5LiW6IuxXHJcbuWnkOWkq++8mua4qeS/oeaWh++8jOWtmeWBpe+8jOWui+W7uuW/l1xyXG7lpJbnlKXvvJrmuKnmt5HmlY/vvIjlpKvvvIzlvKDph5Hoia/vvInvvIzlrZnmmI7mmI7vvIzlrovmuIXmupDvvIjmupDmupDvvInvvIjlprvvvIzlvKDvvIlcclxuXHJcbuiHquWutu+8mumCk/Crlq7vvIzlrZnopb/mgqbvvIjopb/mnaXkuYvmgqbvvIzopb/mlrnmuLjlrabvvIzlvpfkuYvkvJfmgqbvvInvvIzlrZnmpbfpkqfvvIjmraPnm7TogIznqLPph43vvIlcclxuICAgIPCrlq4g5b6I6Zq+6L6T5YWl44CCXHJcbiAgICDjgJTwq5au44CV5a2X5LuT6aKJ56CB5pivVVVNQk/vvIzpg5HnoIHmmK9GVktF44CCXHJcbiAgICDjgJTwq5au44CV5a2X55qEVU5JQ09EReaYr1UrMkI1QUXvvIzkvY3kuo5VTklDT0RF55qE5Lit5pel6Z+p57uf5LiA6KGo5oSP5paH5a2X5omp5bGV5Yy6Q++8jFxyXG4gICAgICAgICAgICAgICAgMTDov5vliLbvvJogMTc3NTgy77yMVVRGLTMy77yaMDAwMkI1QUXvvIxVVEYtOO+8mkYwIEFCIDk2IEFF44CCXHJcbiAgICDjgJTwq5au44CV5a2X5Zyo44CK6YCa55So6KeE6IyD5rGJ5a2X6KGo44CL55qE5LiJ57qn5a2X6KGo5Lit77yM5bqP5Y+3NzM2N+OAglxyXG4gICAgaHR0cHM6Ly93d3cuaGFueXVndW94dWUuY29tL3ppZGlhbi96aS0xNzc1ODJcclxuICAgIFxyXG7lsrPns7vvvJpcclxuICAgIOWys+eItu+8mumCk+eQg+afj++8jOWys+avje+8muWkj+mmpeiOslxyXG4qL1xyXG4ifV19
 </script>
@@ -537,13 +534,6 @@ window._ojs.runtime.interpretFromScriptTags();
       window.document.body.appendChild(a);
     }
     setColorSchemeToggle(hasAlternateSentinel())
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
