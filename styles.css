@@ -95,3 +95,10 @@ The original selector does not work well
   content: none !important;
   padding: 0 !important;
 }
+
+
+@media (max-width: 987.98px) {
+  .ss-desktop-only {
+    display: none !important;
+  }
+}
